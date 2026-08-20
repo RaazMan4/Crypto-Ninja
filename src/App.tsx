@@ -66,11 +66,14 @@ export default function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
+const canvasElement = canvasRef.current;
+if (!canvasElement) return;
 
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
+const context = canvasElement.getContext("2d");
+if (!context) return;
+
+const canvas: HTMLCanvasElement = canvasElement;
+const ctx: CanvasRenderingContext2D = context;
 
     let animationId = 0;
     let lastTime = performance.now();
