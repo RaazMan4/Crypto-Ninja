@@ -1409,12 +1409,11 @@ const ctx: CanvasRenderingContext2D = context;
 
       ctx.beginPath();
 
-      ctx.roundRect(
+      ctx.rect(
         button.x,
         button.y,
         button.width,
         button.height,
-        radius
       );
 
       ctx.fill();
